@@ -1,0 +1,1 @@
+Welcome to the Cairo wiki. Here you will be able to find information for advanced users and developers to get the most out of Cairo.
