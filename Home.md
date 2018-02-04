@@ -4,4 +4,4 @@ Welcome to the Cairo wiki. Here you will be able to find information for advance
 - [Creating Themes](Creating-Themes)
 
 **For users:**
-- [Reset Configuration](Reset-Configuration)
+- [Resetting Configuration](Resetting-Configuration)
