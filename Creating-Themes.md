@@ -5,7 +5,7 @@ First, you should become familiar with XAML, and the ability to define shared st
 
 Then, get comfortable with Cairo's theming implementation by reviewing [the included White theme](https://github.com/cairoshell/cairoshell/blob/master/Cairo%20Desktop/Cairo%20Desktop/White.xaml). This theme overrides a few colors and resources to change the menu bar to a light theme, and is a great starting point for creating a new theme.
 
-Finally, to see all of the items available to style, [see the complete default Cairo style](https://github.com/cairoshell/cairoshell/blob/master/Cairo%20Desktop/Cairo%20Desktop/Cairo.xaml).
+Finally, to see all of the styles available to override, [see the complete default Cairo style](https://github.com/cairoshell/cairoshell/blob/master/Cairo%20Desktop/Cairo%20Desktop/Cairo.xaml).
 
 ## What next?
 If you have created a great theme you'd like to share, please upload it here for the world to enjoy!
