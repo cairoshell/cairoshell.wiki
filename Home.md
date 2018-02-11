@@ -5,3 +5,4 @@ Welcome to the Cairo wiki. Here you will be able to find information for advance
 
 **For users:**
 - [Resetting Configuration](Resetting-Configuration)
+- [Startup Arguments](Startup-Arguments)
