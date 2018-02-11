@@ -2,6 +2,7 @@ Welcome to the Cairo wiki. Here you will be able to find information for advance
 
 **For developers:**
 - [Creating Themes](Creating-Themes)
+- [Developer Toolset](Developer-Toolset)
 
 **For users:**
 - [Resetting Configuration](Resetting-Configuration)
