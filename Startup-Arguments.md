@@ -2,21 +2,21 @@ Startup arguments can be used when starting Cairo from the command line or the R
 
 ***
 
-#### `/noshell`
+#### `/noshell=true`
 Force disable shell mode.
 
 ***
 
-#### `/restart`
+#### `/restart=true`
 If Cairo is set as the current shell (replacing Explorer), this will suppress startup applications from being launched.
 
 ***
-#### `/shell`
+#### `/shell=true`
 Force enable shell mode.
 
 ***
 
-#### `/tour`
+#### `/tour=true`
 Cairo will show the Welcome to Cairo tour, even if it has already been completed.
 
 ***
