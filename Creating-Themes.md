@@ -154,6 +154,10 @@ The [included flat theme](https://github.com/cairoshell/cairoshell/blob/master/C
 - MenubarShadow
 - NullIcon
 - DateTimeIcon
+- MenuBarWindowStyleBackground
+- MenuBarWindowAllowsTransparency
+- TaskBarWindowBackground
+- TaskBarWindowAllowsTransparency
 
 ## What next?
 If you have created a great theme you'd like to share, please open a pull request for the world to enjoy!
