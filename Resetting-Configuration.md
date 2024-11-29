@@ -5,5 +5,5 @@ If you're having problems with Cairo, resetting the configuration is a good firs
 2. Open File Explorer and remove the following items:
    * `%appdata%\CairoAppConfig.xml`
    * `%appdata%\CairoStacksConfig.xml`
-   * `%localappdata%\Cairo_Development_Team\`
+   * `%localappdata%\Cairo Desktop\settings.json`
 3. Start Cairo again from the Start menu.
